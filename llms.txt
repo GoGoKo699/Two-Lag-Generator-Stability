@@ -1,0 +1,15 @@
+# Two observation times and the stability of quantum generators
+
+> With bounded dissipation and generator norm at most B, channel errors ε at times 1 and the golden ratio leave a sharp generator uncertainty of order min{B, B²ε}.
+
+Start with [the physical question and operating limits](README.md). Use the following sources in order for the model, proof and scope.
+
+1. [Measuring generator ambiguity](science/model.md)
+2. [Balanced interpolation at a short time](science/proof.md)
+3. [Two nearly invisible rotation axes](science/axes.md)
+
+- [Study the argument](learning/README.md) through the source bridge and 30 milestones.
+- [Check attribution](references/RELATED_WORK.md) for inherited techniques and the distinction from earlier work.
+- [Reproduce finite cases](verification/check.py) with the command in README.md. The test checks word counts, prefix excursions, the short residual and the explicit qubit pair at several budgets. It does not numerically optimize over Lindblad generators.
+
+Reproduction instructions — verification/README.md
