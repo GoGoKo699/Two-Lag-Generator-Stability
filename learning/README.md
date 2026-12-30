@@ -2,7 +2,11 @@
 
 ## From the source to the problem
 
-Michael A. Nielsen and Isaac L. Chuang, [*Quantum Computation and Quantum Information*](https://assets.cambridge.org/97811070/02173/toc/9781107002173_toc.pdf), 10th anniversary edition.
+For the connection with [Two-Snapshot Hamiltonian Learning](https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning), use Ángel Rivas and Susana F. Huelga, [*Open Quantum Systems. An Introduction*](https://arxiv.org/pdf/1104.5242v2), manuscript v2 (2012). Sections 2.1–2.2 give induced norms and exponentials. Apply §3 to move a state evolution onto a measured observable. Section 4.4 separates a linear inverse from a physical reverse process. Section 5.2 explains the generator decomposition used in the full-channel problem.
+
+**Try a boundary bond.** Start from a Pauli X on site one and let H = h Z ⊗ X. The derivative of the observable is −2h Y ⊗ X at zero. Restricting H to site one gives derivative zero. The first added shell must therefore include this crossing, with a change proportional to the coefficient difference. [Follow the successive restrictions](../science/window.md#how-truncation-preserves-the-mismatch-factor) and then see why every negative step is handled inside an exact model.
+
+**Further reading on channel distance.** Michael A. Nielsen and Isaac L. Chuang, [*Quantum Computation and Quantum Information*](https://assets.cambridge.org/97811070/02173/toc/9781107002173_toc.pdf), 10th anniversary edition.
 
 Use §§8.4.1–8.4.2 to distinguish a master equation from a reconstructed channel. Section 9.2.1 gives trace distance on states. In this problem an inert reference is allowed and we use the full norm without the half factor. For a Pauli Hamiltonian with energy gap 2π the first observation erases a whole rotation. Tracking the second observation and a nearby axis reveals why the inverse problem still has a cost.
 
@@ -68,10 +72,10 @@ The channel metric and inverse bound set up the two complementary uses of Fibona
 
 **M27 · What axis gap is allowed?** Match the channel error budget at both observations. [Two nearly invisible rotation axes](../science/axes.md)
 
-**M28 · Where does saturation occur?** Compare the small-angle law with the full norm cap. [Two nearly invisible rotation axes](../science/axes.md)
+**M28 · Where does saturation occur?** Compare the small-angle law with the full norm cap. Embed the qubit by a common direct sum and check why the example survives. [Two nearly invisible rotation axes](../science/axes.md)
 
-**M29 · Can a larger system avoid the example?** Embed the qubit in a common direct sum. [Two nearly invisible rotation axes](../science/axes.md)
+**M29 · Which local errors survive interpolation?** Reuse M15–M19 in application order. Identify the post-step sum and expand across the two boundary bonds. Explain why telescoping the shells retains the mismatch factor. [Local proof](../science/window.md)
 
-**M30 · What has been estimated?** Distinguish compatible diameter from tomography or efficient inference. [Two nearly invisible rotation axes](../science/axes.md)
+**M30 · What has been estimated?** Use M29 and Pauli averaging to extract one measurable entry. Contrast the local coefficient guarantee with the full-channel diameter from M21 and M28. Explain why only the static chain result here leads to a shot count. [Window to observable](../science/window.md#from-one-site-outputs-to-an-evolved-probe)
 
 [Overview](../README.md) · [Research sources](../references/RELATED_WORK.md) · [Finite checks](../verification/check.py)
