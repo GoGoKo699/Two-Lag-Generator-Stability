@@ -28,4 +28,4 @@ Dividing by |τ| and using p+q=O(B) proves O(B²ε). The triangle bound 2B compl
 
 ---
 
-[Measuring generator ambiguity](model.md) · [Two nearly invisible rotation axes](axes.md) · [References](../references/RELATED_WORK.md)
+[Local comparison on a chain](window.md) · [Measuring generator ambiguity](model.md) · [Two nearly invisible rotation axes](axes.md) · [References](../references/RELATED_WORK.md)

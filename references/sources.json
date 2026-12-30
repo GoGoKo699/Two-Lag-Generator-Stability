@@ -10,5 +10,17 @@
  {
   "title": "Quantum Computation and Quantum Information",
   "url": "https://assets.cambridge.org/97811070/02173/toc/9781107002173_toc.pdf"
+ },
+ {
+  "title": "Open Quantum Systems. An Introduction",
+  "url": "https://arxiv.org/pdf/1104.5242v2"
+ },
+ {
+  "title": "Two-Snapshot Hamiltonian Learning",
+  "url": "https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/tree/51d81d11e6b2ab4201369543d9d68c6c430d45ea/science"
+ },
+ {
+  "title": "Optimal learning of quantum Hamiltonians from high-temperature Gibbs states",
+  "url": "https://arxiv.org/pdf/2108.04842"
  }
 ]
